@@ -2,9 +2,9 @@
 from services import gemini_service, ml_service
 
 FALLBACK_ADVICE = {
-    "Scam": "Huwag mag-click ng link o magbigay ng OTP/PIN. I-block ang number at i-report sa GCash/bank o sa 7726.",
-    "Suspicious": "Mag-ingat. Huwag munang mag-click o mag-reply. I-verify sa official app o hotline ng kompanya.",
-    "Safe": "Mukhang okay ang message, pero huwag pa rin magbigay ng OTP o password sa kahit sino.",
+    "Scam": "Do not click any link or share your OTP/PIN. Block the number and report it to GCash/your bank or to 7726.",
+    "Suspicious": "Be careful. Do not click or reply yet. Verify through the company's official app or hotline.",
+    "Safe": "The message looks okay, but never share your OTP or password with anyone.",
 }
 
 
@@ -39,7 +39,7 @@ def analyze_message(text: str, ml_model, api_key: str | None, language: str, mod
         "risk_score": score,
         "scam_type": ml["category"] if verdict != "Safe" else "None",
         "red_flags": [],
-        "explanation": "Resulta ito ng local ML model (walang AI explanation dahil hindi available ang Gemini).",
+        "explanation": "This result comes from the local ML model (no AI explanation because Gemini is not available).",
         "advice": FALLBACK_ADVICE[verdict],
         "agreement": None,
     })

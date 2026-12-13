@@ -52,13 +52,13 @@ st.caption("AI Scam Text Detector and Safety Advisor for Taglish and Bisaya mess
 
 with st.sidebar:
     st.header("Settings")
-    language = st.radio("Language ng explanation", ["Taglish", "English", "Bisaya"])
+    language = st.radio("Explanation language", ["Taglish", "English", "Bisaya"], index=1)
     st.markdown("---")
-    st.markdown("**Paano gamitin**\n1. I-paste ang text message\n2. I-click ang *Analyze*\n3. Basahin ang verdict at payo")
+    st.markdown("**How to use**\n1. Paste the text message\n2. Click *Analyze*\n3. Read the verdict and advice")
     st.markdown("---")
-    st.info("Huwag mag-paste ng personal na info (OTP, password, buong account number).")
+    st.info("Do not paste personal info (OTP, password, full account number).")
     if not api_key:
-        st.warning("Walang Gemini API key. ML-only mode muna.")
+        st.warning("No Gemini API key found. Running in ML-only mode.")
 
 tab_manual, tab_auto = st.tabs(["🔍 Manual check", "📥 Auto-detect inbox (simulation)"])
 
@@ -69,16 +69,16 @@ with tab_manual:
         if col.button(name, width="stretch"):
             st.session_state.text = msg
 
-    text = st.text_area("I-paste ang suspicious na message dito:", key="text", height=140, max_chars=1000)
+    text = st.text_area("Paste the suspicious message here:", key="text", height=140, max_chars=1000)
 
     if st.button("🔍 Analyze", type="primary", width="stretch"):
         if not text.strip():
-            st.warning("Maglagay muna ng message.")
+            st.warning("Please enter a message first.")
         else:
-            with st.spinner("Sinusuri ang message..."):
+            with st.spinner("Analyzing message..."):
                 res = analyze_message(text.strip(), model, api_key, language, model_name)
             if "error" in res:
-                st.error(f"Hindi nakonekta sa Gemini, ML result ang ipinapakita. ({res['error'][:150]})")
+                st.error(f"Could not connect to Gemini, showing the ML result instead. ({res['error'][:150]})")
 
             color = COLORS[res["verdict"]]
             st.markdown(f"## {ICONS[res['verdict']]} :{color}[{res['verdict'].upper()}]")
@@ -93,11 +93,11 @@ with tab_manual:
                 st.markdown("**Red flags:**")
                 for flag in res["red_flags"]:
                     st.markdown(f"- 🚩 {flag}")
-            st.success(f"**Gagawin mo:** {res['advice']}")
+            st.success(f"**What to do:** {res['advice']}")
             if res.get("agreement") is True:
-                st.caption("Parehong nagkasundo ang Gemini at ML model.")
+                st.caption("Gemini and the ML model agree.")
             elif res.get("agreement") is False:
-                st.caption("Magkaiba ang resulta ng Gemini at ML. Mag-ingat pa rin.")
+                st.caption("Gemini and the ML model disagree. Stay careful.")
             st.caption(f"Source: {res['source']}")
 
             st.session_state.history.append({
@@ -109,7 +109,7 @@ with tab_manual:
             })
 
     st.markdown("---")
-    st.subheader("📊 History at Dashboard")
+    st.subheader("📊 History and Dashboard")
     if st.session_state.history:
         hist = pd.DataFrame(st.session_state.history)
         st.dataframe(hist, width="stretch", hide_index=True)
@@ -122,12 +122,12 @@ with tab_manual:
             if not scams.empty:
                 st.plotly_chart(px.pie(scams, names="Type", title="Scam types"), width="stretch")
             else:
-                st.caption("Wala pang scam na na-detect.")
+                st.caption("No scams detected yet.")
         if st.button("Clear history"):
             st.session_state.history = []
             st.rerun()
     else:
-        st.caption("Wala pang history. Mag-analyze ng message para lumabas dito.")
+        st.caption("No history yet. Analyze a message to see it here.")
 
 
 def render_card(item: dict):
@@ -139,7 +139,7 @@ def render_card(item: dict):
         right.markdown(f"**{item['risk']}%** risk")
         st.write(item["message"])
         if item["verdict"] != "Safe":
-            st.caption(f"Posibleng uri: {item['type']}. Huwag mag-click ng link o magbigay ng OTP.")
+            st.caption(f"Possible type: {item['type']}. Do not click links or share your OTP.")
 
 
 def load_inbox_pool() -> pd.DataFrame:
@@ -148,21 +148,21 @@ def load_inbox_pool() -> pd.DataFrame:
 
 with tab_auto:
     st.subheader("📥 Auto-detect inbox (simulation)")
-    st.info("**SIMULATION ito.** Ipinapakita nito kung paano gagana ang awtomatikong detection kapag may "
-            "dumating na mensahe. Hindi pa nito nababasa ang totoong SMS o chat sa phone mo. "
-            "Ang mga mensahe ay galing sa test set na hindi pa nakikita ng model.")
+    st.info("**This is a SIMULATION.** It shows how automatic detection would work when a new message "
+            "arrives. It does not read real SMS or chat messages on your phone yet. "
+            "The messages come from a test set that the model has not seen before.")
     c1, c2 = st.columns(2)
-    n_msgs = c1.slider("Ilang mensahe ang darating", 3, 12, 8)
-    delay = c2.slider("Segundo bawat mensahe", 0.0, 3.0, 1.2, 0.1)
+    n_msgs = c1.slider("Number of incoming messages", 3, 12, 8)
+    delay = c2.slider("Seconds between messages", 0.0, 3.0, 1.2, 0.1)
 
     if "inbox" not in st.session_state:
         st.session_state.inbox = []
 
-    if st.button("▶️ Simulan ang auto-scan", type="primary", width="stretch"):
+    if st.button("▶️ Start auto-scan", type="primary", width="stretch"):
         pool = load_inbox_pool().sample(n=n_msgs).reset_index(drop=True)
         st.session_state.inbox = []
         feed = st.empty()
-        progress = st.progress(0.0, text="Naghihintay ng mga mensahe...")
+        progress = st.progress(0.0, text="Waiting for incoming messages...")
         for i, row in pool.iterrows():
             time.sleep(delay)
             ml = ml_service.predict(model, row["message"])
@@ -175,11 +175,11 @@ with tab_auto:
                 "type": ml["category"],
             })
             if verdict == "Scam":
-                st.toast("🚨 Posibleng SCAM ang bagong mensahe!", icon="🚨")
+                st.toast("🚨 Possible SCAM detected in the new message!", icon="🚨")
             with feed.container():
                 for item in reversed(st.session_state.inbox):
                     render_card(item)
-            progress.progress((i + 1) / len(pool), text=f"Nasuri na: {i + 1}/{len(pool)}")
+            progress.progress((i + 1) / len(pool), text=f"Scanned: {i + 1}/{len(pool)}")
         progress.empty()
     else:
         for item in reversed(st.session_state.inbox):
@@ -193,5 +193,5 @@ with tab_auto:
         a.metric("🚨 Scam", int(counts.get("Scam", 0)))
         b.metric("⚠️ Suspicious", int(counts.get("Suspicious", 0)))
         c.metric("✅ Safe", int(counts.get("Safe", 0)))
-        st.caption("Ang awtomatikong scan ay gumagamit ng local ML model (mabilis, walang internet at "
-                   "walang Gemini quota). Para sa mas malalim na paliwanag, gamitin ang tab na Manual check.")
+        st.caption("The automatic scan uses the local ML model (fast, no internet and no Gemini quota). "
+                   "For a deeper explanation, use the Manual check tab.")
