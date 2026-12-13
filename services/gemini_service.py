@@ -66,25 +66,58 @@ def _generate(client, model_name: str, text: str, language: str):
     )
 
 
+MAX_FALLBACKS = 3
+SKIP_WORDS = ("image", "tts", "audio", "live", "native", "embedding", "robotics", "computer-use")
+
+
+def _attempts(client, model: str, text: str, language: str, attempts: int):
+    """Call one model up to `attempts` times. Retry only on temporary errors."""
+    for attempt in range(attempts):
+        try:
+            return _generate(client, model, text, language)
+        except Exception as exc:  # noqa: BLE001
+            if not _is_transient(exc) or attempt == attempts - 1:
+                raise
+            time.sleep(1.5 * (attempt + 1))
+
+
+def _discover_fallbacks(client, primary: str) -> list:
+    """Ask Google which Flash models this API key can use (newest, non-lite first)."""
+    try:
+        found = []
+        for m in client.models.list():
+            name = (getattr(m, "name", "") or "").removeprefix("models/")
+            low = name.lower()
+            actions = getattr(m, "supported_actions", None) or []
+            if actions and "generateContent" not in actions:
+                continue
+            if "flash" not in low or name == primary or any(w in low for w in SKIP_WORDS):
+                continue
+            found.append(name)
+        found.sort(reverse=True)                       # higher version numbers first
+        found.sort(key=lambda n: "lite" in n.lower())  # regular Flash before Flash-Lite
+        return found
+    except Exception:  # noqa: BLE001
+        return []
+
+
 def _generate_with_retry(client, model_name: str, text: str, language: str):
-    """Try the main model a few times, then the optional fallback model."""
-    models = [model_name]
+    """Main model first. If it is busy, try other Flash models. Else raise the main error."""
+    try:
+        return _attempts(client, model_name, text, language, RETRIES_PER_MODEL)
+    except Exception as exc:  # noqa: BLE001
+        primary_error = exc
+        if not _is_transient(exc):
+            raise
+    candidates = []
     if FALLBACK_MODEL and FALLBACK_MODEL != model_name:
-        models.append(FALLBACK_MODEL)
-    primary_error = None
-    for index, model in enumerate(models):
-        for attempt in range(RETRIES_PER_MODEL):
-            try:
-                return _generate(client, model, text, language)
-            except Exception as exc:  # noqa: BLE001
-                if index == 0:
-                    primary_error = exc
-                if not _is_transient(exc):
-                    if index == 0:
-                        raise  # bad key, quota, bad request: retrying will not help
-                    break  # the fallback model is unusable (e.g. 404): ignore it
-                if attempt < RETRIES_PER_MODEL - 1:
-                    time.sleep(1.5 * (attempt + 1))
+        candidates.append(FALLBACK_MODEL)
+    candidates += [m for m in _discover_fallbacks(client, model_name) if m not in candidates]
+    for model in candidates[:MAX_FALLBACKS]:
+        try:
+            return _attempts(client, model, text, language, 1)
+        except Exception:  # noqa: BLE001
+            continue  # busy or unavailable: try the next one
     raise primary_error
 
 
