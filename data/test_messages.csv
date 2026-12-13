@@ -1,0 +1,40 @@
+message,label,source
+"hi ma, mga 7 na ko makauwi. wag nyo na ko hintayin kumain",Safe,synthetic_holdout
+"gcash: you received php 1,000.00 from maria s. ref no 7261948305. thank you for using gcash",Safe,synthetic_holdout
+"Pls send me the file ng report natin before 5pm, thanks",Safe,synthetic_holdout
+Unsa oras ta magkita? ako naa na sa mall,Safe,synthetic_holdout
+Your OTP for Shopee login is 553821. Do not share this with anyone.,Safe,synthetic_holdout
+Smart: You have used 80% of your data allowance. Visit the Smart app to check balance.,Safe,synthetic_holdout
+"Kuya pasabi nlng po kay boss na may sakit ako ngayon, di ako makapasok",Safe,synthetic_holdout
+Reminder from school: PTA meeting on Saturday 10am at the gym.,Safe,synthetic_holdout
+"BDO: Your PHP 3,500.00 ATM withdrawal on 11/28 was successful. Never share your PIN.",Safe,synthetic_holdout
+"Lola nakauli na ko sa balay, salamat sa pagpangita nako",Safe,synthetic_holdout
+Order mo po ay ready for pickup sa Jollibee counter 3. Thank you!,Safe,synthetic_holdout
+"Anak, tawag ka sa tita mo, may ipapaabot daw sa nanay mo",Safe,synthetic_holdout
+Grab: Your driver is 2 minutes away. Plate no. NBC 4521.,Safe,synthetic_holdout
+pwede ba mag-reschedule ng meeting? may biglaang lakad kasi ako,Safe,synthetic_holdout
+"GCASH ALERT!! ang acct mo na LIMITED, i verify now sa gcash-ph-verify.top or ma delete within 1hr",Fake GCash/Bank,synthetic_holdout
+bdo: nka lock ang acct nyo. send nyo po otp at mpin sa number na ito para ma unlock,Fake GCash/Bank,synthetic_holdout
+Maya: Naay dili kasagarang transaksyon. Ibutang imong OTP sa bit.ly/mayahelp88 aron ma-stop,Fake GCash/Bank,synthetic_holdout
+UNIONBANK: we detected login from unknown device. confirm your PIN here unionbank-safe.xyz,Fake GCash/Bank,synthetic_holdout
+GCash promo: i-update ang app para sa libreng PHP 500. ilagay ang MPIN sa link: gcash-update.cc,Fake GCash/Bank,synthetic_holdout
+congrats!! napili ka sa SM raffle. php 40k cash. magsend lang ng 300 for processing sa gcash,Prize/Raffle,synthetic_holdout
+"Nakadaog ka sa Lucky Spin sa Facebook, motorsiklo! Ihatag ang ID ug address, bayad ug PHP 700 para sa shipping",Prize/Raffle,synthetic_holdout
+WINNER! you won iphone 15 from Globe Mega Raffle. click link claim now: globe-promo-win.top,Prize/Raffle,synthetic_holdout
+"Ikaw ang champion sa Jollibee giveaway ug PHP 15,000. DM sa Telegram para ma-claim",Prize/Raffle,synthetic_holdout
+"Prize notice: grand prize php 200,000 for you. send tax fee 1,500 first before release",Prize/Raffle,synthetic_holdout
+"hiring online workers!! 2k daily, like lang ng videos. deposit 500 muna para sa activation",Job Offer,synthetic_holdout
+"Naay trabaho, WFH, PHP 25k kada semana. Magbayad ug PHP 1,000 para sa training.",Job Offer,synthetic_holdout
+we found ur resume. part time PHP 700/hr. add us sa whatsapp. limited slots,Job Offer,synthetic_holdout
+"Hired ka na sa Lazada online task! Magtop-up ng PHP 2,500 para makapagsimula",Job Offer,synthetic_holdout
+"abroad job guaranteed visa! 10k placement fee lang, flight mo bukas",Job Offer,synthetic_holdout
+"approved na loan mo 30k! walang requirements. bayad ka muna 1,200 insurance fee para marelease",Loan,synthetic_holdout
+Cash loan instant 5 mins! download app: fastcash-ph.top. i-allow ang contacts mo,Loan,synthetic_holdout
+"Loan nimo naka-approve na, PHP 20,000. Pagbayad ug PHP 800 nga processing fee sa GCash",Loan,synthetic_holdout
+overdue ka na. magbayad ka ngayon o ipapakalat namin sa fb at contacts mo,Loan,synthetic_holdout
+qualified ka sa gov loan 15k. mag register sa link at magbayad ng 900 handling fee,Loan,synthetic_holdout
+J&T: ang parcel mo ay hold. update address dito at bayad 35 jnt-fix-address.xyz,Fake Delivery,synthetic_holdout
+LBC: Ang package gikan sa abroad naa sa customs. Bayad ug PHP 900 sa GCash aron ma-release,Fake Delivery,synthetic_holdout
+shopee: cant deliver ur parcel. pay 45 redelivery fee at spx-pay.top within 12hrs,Fake Delivery,synthetic_holdout
+"Rider po ito, click nyo link para ma confirm delivery at ilagay ang OTP: bit.ly/riderconfirm2",Fake Delivery,synthetic_holdout
+Flash Express: failed delivery. ilagay ang card details para sa re-delivery: flash-resched.online,Fake Delivery,synthetic_holdout

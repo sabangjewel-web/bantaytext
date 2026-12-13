@@ -16,7 +16,11 @@ app.py                    Streamlit UI
 services/gemini_service.py  Gemini API call
 services/ml_service.py      TF-IDF + Logistic Regression
 services/analyzer.py        Combines both results
-data/training_messages.csv  Labeled sample messages
+data/real_messages.csv      73 REAL Philippine messages (with source links)
+data/training_messages.csv  140 labeled synthetic messages (training)
+data/test_messages.csv      39 hold-out messages (testing only)
+evaluate.py                 Accuracy evaluation (75/25 split, CV, hold-out)
+EVALUATION_REPORT.md        Dataset description and accuracy proof
 ```
 
 ## Run locally
@@ -35,3 +39,7 @@ Streamlit, Pandas, Plotly, scikit-learn, google-genai. Models: Gemini (zero-shot
 
 ## Disclaimer
 BantayText is a student project and can make mistakes. Always verify with the official bank, e-wallet or courier.
+
+
+## Auto-detect inbox (simulation)
+The app has a second tab, **Auto-detect inbox (simulation)**. It feeds incoming messages one by one and the local ML model flags each as Safe, Suspicious or Scam automatically. It is a simulation only. It does not read real SMS or chat messages. A real Android version (notification listener) is planned as future work.

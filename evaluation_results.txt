@@ -1,0 +1,44 @@
+==================================================================
+BANTAYTEXT MODEL EVALUATION (TF-IDF + Logistic Regression)
+==================================================================
+Synthetic training messages : 140
+REAL messages (Philippines) : 73
+label
+Safe               25
+Fake GCash/Bank    20
+Other Scam         19
+Fake Delivery       6
+Prize/Raffle        3
+  Safe 25 | Scam 48 | always-say-Scam baseline accuracy = 65.8%
+  (Accuracy is only meaningful if it beats this baseline.)
+
+(A message counts as flagged when P(scam) >= 50%, like the app. Exact type = highest-probability class.)
+
+TEST 1: BEFORE adding real data (train on synthetic only, test on all real messages)
+  Safe vs Scam accuracy 54.8% | scams caught 45.8% | safe correct 72.0%
+
+TEST 2: 75% train / 25% test on REAL messages (30 different random splits)
+  (training = all synthetic + 75% of real; test = unseen 25% of real, by source post)
+  Safe vs Scam accuracy : mean 79.8% | min 55.6% | max 100.0%
+  Balanced accuracy     : mean 79.0%
+  Scams caught          : mean 81.7%
+  Safe messages correct : mean 76.3%
+  Exact-type accuracy   : mean 69.4%
+  Splits with accuracy >= 75%: 21/30
+
+Detailed example split: 55 real train / 18 real test
+  accuracy 83.3%
+             pred Safe  pred Scam
+actual Safe          6          0
+actual Scam          3          9
+
+TEST 3: 5-fold cross-validation on REAL messages (20 repeats, grouped by source post)
+  Safe vs Scam accuracy : 89.5% (+/- 1.8%)
+  Balanced accuracy     : 88.1%
+  Scams caught          : 92.5%
+  Safe messages correct : 83.8%
+  Exact-type accuracy   : 74.8%
+
+TEST 4 (reference): synthetic hold-out set, trained on synthetic only
+  39 messages | Safe vs Scam accuracy 97.4% | exact-type 100.0%
+  NOTE: this set was written by the same team, so it is optimistic.

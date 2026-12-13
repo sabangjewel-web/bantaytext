@@ -1,63 +1,141 @@
-message,label
-"Hi Ma, nagpa-load ako ng 100 kanina, nakuha mo na ba? Salamat po.",Safe
-"Reminder: may meeting tayo bukas 9am sa room 204. Wag kalimutan ang laptop.",Safe
-"Gikan ko sa palengke, unsa imong gusto nga ipalit nako para ugma?",Safe
-"Your GCash cash-in of PHP 500.00 was successful. Ref No. 1029384756. Thank you for using GCash.",Safe
-"Kuya, asa naka? Nag-wait na mi diri sa Ayala, dali ra.",Safe
-"Your OTP is 482913. Do not share this code with anyone. Valid for 5 minutes.",Safe
-"Nasa bahay na po ako, pakisabi kay Mama na wag na ako hintayin sa hapunan.",Safe
-"Ma'am, ready na po ang inyong order sa pickup counter. Salamat po sa pag-order.",Safe
-"Pre, pwede ka ba mag-tutor sa Math sa Sabado? Bayad ko 300 per hour.",Safe
-"Maayong buntag! Ipaalala lang nako ang atong praktis sa choir mamayang 4pm.",Safe
-"Your electricity bill for October is PHP 2,340. Due date: Nov 25. Pay via official app or accredited centers.",Safe
-"Thanks for your payment. Your receipt has been sent to your registered email.",Safe
-"ALERT: Ang GCash account mo ay LIMITED na. I-verify agad ang iyong account sa gcash-verify-ph.xyz/login o ma-block permanently within 24 hrs.",Fake GCash/Bank
-"BDO NOTICE: Suspicious login detected sa account mo. I-click ang link para i-update ang details: bit.ly/bdo-secure88 at ilagay ang OTP.",Fake GCash/Bank
-"Dear customer, ang iyong Maya wallet ay na-suspend. Reply with your MPIN at OTP para ma-reactivate ngayon din.",Fake GCash/Bank
-"GCash: May pumasok na PHP 15,000 sa account mo by mistake. Pakibalik sa 0917xxxxxxx, kung hindi ma-freeze ang account mo.",Fake GCash/Bank
-"BPI Alert: Ang card mo ay naka-lock. Mag-login sa bpi-online-update.com para ma-unlock. Ibigay ang CVV at PIN.",Fake GCash/Bank
-"Naay unauthorized transaction sa imong GCash. Pindota ang link ug isulod ang imong MPIN para ma-cancel: tinyurl.com/gc-cancel",Fake GCash/Bank
-"URGENT: Ang UnionBank account mo ay ma-close in 2 hours. Confirm your details here: ub-verify-now.top",Fake GCash/Bank
-"Landbank notice: Na-detect ang kakaibang aktibidad. Send your account number and OTP to this number to secure your funds.",Fake GCash/Bank
-"PayMaya: Congratulations, na-upgrade ang wallet mo. I-click ang link at ilagay ang password para ma-confirm.",Fake GCash/Bank
-"Security alert! Ang SMS na ito galing sa GCash. Ipadala ang 6-digit code na dumating sa phone mo para i-secure ang account mo.",Fake GCash/Bank
-"CONGRATULATIONS! Nanalo ka ng PHP 50,000 sa GCash Anniversary Raffle! I-click ang link para i-claim: bit.ly/claim-prize-50k",Prize/Raffle
-"Ikaw ang napili na winner ng Smart Mega Raffle 2026! Magbayad lang ng PHP 500 processing fee para makuha ang iyong brand new iPhone.",Prize/Raffle
-"Nakadaog ka ug motorsiklo sa Facebook Giveaway! Send your full name, address ug ID para ma-claim. Hurry, limited time!",Prize/Raffle
-"Winner ka! Ang number mo ay napili sa Lucky Draw ng Globe. Tumawag sa 0926xxxxxxx para sa claim ng PHP 100,000 cash.",Prize/Raffle
-"Congrats! You won a free Samsung phone from Shopee Mega Sale. Pay shipping fee of PHP 350 via GCash to claim.",Prize/Raffle
-"PBA TICKET RAFFLE: Ikaw ay nanalo ng 2 tickets at PHP 20,000! Mag-send ng GCash PHP 200 para sa verification ng prize.",Prize/Raffle
-"Swerte mo! Napili ka sa Jollibee Free Meal for a Year promo. I-click ang link at i-share sa 10 friends para i-claim.",Prize/Raffle
-"Nakadaog ka sa TikTok Lucky Spin ug PHP 25,000. Ihatag ang imong GCash number ug OTP aron madawat ang premyo.",Prize/Raffle
-"Mabuhay! Ikaw ay isa sa mga lucky winners ng Cash Giveaway. I-message agad kami sa Telegram para sa prize.",Prize/Raffle
-"Notice: You have been selected as Grand Prize winner of PHP 1,000,000. Send tax fee PHP 2,000 first to release the money.",Prize/Raffle
-"HIRING! Online Job, PHP 3,000-5,000 DAILY, like and subscribe lang sa videos. Walang experience needed. Message us sa Telegram agad.",Job Offer
-"Need 10 tao for work from home! Kita ka ng PHP 1,500 per day sa pag-rate ng products. Magdeposit lang ng PHP 1,000 for activation.",Job Offer
-"Naay trabaho online, sweldo PHP 20,000 per week. Magbayad lang ug PHP 800 nga registration fee ug training materials.",Job Offer
-"Hi, we found your resume. Part-time job, PHP 800 per hour. Add us on WhatsApp para sa details. Limited slots only!",Job Offer
-"Hiring ng data encoder! No interview, agad-agad ang start. Send PHP 500 para sa uniform at ID, refundable daw.",Job Offer
-"Earn PHP 10,000 daily gamit lang ang phone! I-click ang link, mag-register at mag-invest ng PHP 2,000 para sa starter task.",Job Offer
-"Congratulations, hired ka na bilang Lazada online reviewer! Magpadala ng bank details at selfie with ID para sa payroll.",Job Offer
-"Trabaho sa abroad, visa guaranteed! Bayad lang ng PHP 15,000 placement fee ngayon, bukas na ang flight mo.",Job Offer
-"Gusto ka namin i-hire as home-based agent. Walang requirements, PHP 4,000 daily. Pindota ang link ug pagbayad sa slot fee.",Job Offer
-"Task job alert! Kumita ng PHP 300 sa bawat task, i-withdraw agad. Mag-top up muna ng PHP 3,000 para ma-unlock ang higher tasks.",Job Offer
-"APPROVED na ang loan mo na PHP 20,000! Walang collateral, walang requirements. Magbayad lang ng PHP 1,500 insurance fee bago i-release.",Loan
-"Need urgent cash? Instant loan up to PHP 50,000, no credit check. Pindota ang link at ibigay ang ID at selfie: bit.ly/fastloan-ph",Loan
-"Naa kay pre-approved nga loan nga PHP 30,000! Ipadala ang processing fee nga PHP 1,000 sa GCash aron ma-release ugma.",Loan
-"Utang? Wag kang mag-alala! Online lending, 5 minutes approval. I-download ang app at bigyan ng access ang contacts at photos mo.",Loan
-"FINAL NOTICE: Overdue ang loan mo. Magbayad ngayon o ipapahiya ka namin sa lahat ng contacts mo at sa Facebook.",Loan
-"Congrats! Qualified ka for PHP 100,000 SSS-backed loan. Send your SSS number at PHP 2,000 reservation fee para sa release.",Loan
-"Loan approved ka na pero kulang ang credit score mo. Magdeposit ng PHP 3,000 para ma-boost at ma-release ang pera mo.",Loan
-"Kinahanglan ug kwarta? Dali-dali nga loan, walay collateral. Magbayad lang ug PHP 700 nga verification fee ug mag-send ug selfie.",Loan
-"Pautang! Walang credit check, 0% interest sa unang buwan. I-click ang link at mag-send ng PHP 500 para sa notarial fee.",Loan
-"Government Cash Aid Loan: PHP 25,000 para sa lahat ng employed. Mag-register sa link na ito at magbayad ng PHP 1,200 handling fee.",Loan
-"J&T Express: Hindi ma-deliver ang parcel mo dahil kulang ang address. I-update dito sa jnt-redelivery-ph.top at magbayad ng PHP 35.",Fake Delivery
-"LBC NOTICE: Ang package mo ay naka-hold sa warehouse. Magbayad ng customs fee PHP 450 gamit ang link: bit.ly/lbc-hold-pay",Fake Delivery
-"Ang imong parcel gikan sa Shopee naa sa Cebu hub apan dili ma-deliver. Pindota ang link ug ibutang ang imong card details para sa redelivery fee.",Fake Delivery
-"Flash Express: Ang parcel ay returned to sender. Confirm your delivery address at magbayad ng PHP 99 re-delivery fee: flash-track.xyz",Fake Delivery
-"DHL: May dumating na package galing abroad. Magbayad ng PHP 1,800 customs tax sa GCash para ma-release ngayong araw.",Fake Delivery
-"Your Lazada order cannot be delivered. Update your details within 12 hours or the parcel will be cancelled: lzd-update.top/track",Fake Delivery
-"Kuya rider here, nasa labas na ako ng bahay mo. Paki-click ang link at i-send ang OTP para ma-confirm ang delivery.",Fake Delivery
-"Ninja Van: Delivery failed. I-reschedule ngayon at ilagay ang credit card info para sa verification: ninja-reschedule.online",Fake Delivery
-"Naay package nga naghulat nimo sa post office. Magpadala ug PHP 250 storage fee aron dili ma-return sa sender.",Fake Delivery
-"PHLPost: Ang inyong parcel ay may unpaid duties. Mag-click dito at magbayad within 24 hrs o ma-return ito: phlpost-duty.cc",Fake Delivery
+message,label,source
+"Hi Ma, nagpa-load ako ng 100 kanina, nakuha mo na ba? Salamat po.",Safe,synthetic_v1
+Reminder: may meeting tayo bukas 9am sa room 204. Wag kalimutan ang laptop.,Safe,synthetic_v1
+"Gikan ko sa palengke, unsa imong gusto nga ipalit nako para ugma?",Safe,synthetic_v1
+Your GCash cash-in of PHP 500.00 was successful. Ref No. 1029384756. Thank you for using GCash.,Safe,synthetic_v1
+"Kuya, asa naka? Nag-wait na mi diri sa Ayala, dali ra.",Safe,synthetic_v1
+Your OTP is 482913. Do not share this code with anyone. Valid for 5 minutes.,Safe,synthetic_v1
+"Nasa bahay na po ako, pakisabi kay Mama na wag na ako hintayin sa hapunan.",Safe,synthetic_v1
+"Ma'am, ready na po ang inyong order sa pickup counter. Salamat po sa pag-order.",Safe,synthetic_v1
+"Pre, pwede ka ba mag-tutor sa Math sa Sabado? Bayad ko 300 per hour.",Safe,synthetic_v1
+Maayong buntag! Ipaalala lang nako ang atong praktis sa choir mamayang 4pm.,Safe,synthetic_v1
+"Your electricity bill for October is PHP 2,340. Due date: Nov 25. Pay via official app or accredited centers.",Safe,synthetic_v1
+Thanks for your payment. Your receipt has been sent to your registered email.,Safe,synthetic_v1
+ALERT: Ang GCash account mo ay LIMITED na. I-verify agad ang iyong account sa gcash-verify-ph.xyz/login o ma-block permanently within 24 hrs.,Fake GCash/Bank,synthetic_v1
+BDO NOTICE: Suspicious login detected sa account mo. I-click ang link para i-update ang details: bit.ly/bdo-secure88 at ilagay ang OTP.,Fake GCash/Bank,synthetic_v1
+"Dear customer, ang iyong Maya wallet ay na-suspend. Reply with your MPIN at OTP para ma-reactivate ngayon din.",Fake GCash/Bank,synthetic_v1
+"GCash: May pumasok na PHP 15,000 sa account mo by mistake. Pakibalik sa 0917xxxxxxx, kung hindi ma-freeze ang account mo.",Fake GCash/Bank,synthetic_v1
+BPI Alert: Ang card mo ay naka-lock. Mag-login sa bpi-online-update.com para ma-unlock. Ibigay ang CVV at PIN.,Fake GCash/Bank,synthetic_v1
+Naay unauthorized transaction sa imong GCash. Pindota ang link ug isulod ang imong MPIN para ma-cancel: tinyurl.com/gc-cancel,Fake GCash/Bank,synthetic_v1
+URGENT: Ang UnionBank account mo ay ma-close in 2 hours. Confirm your details here: ub-verify-now.top,Fake GCash/Bank,synthetic_v1
+Landbank notice: Na-detect ang kakaibang aktibidad. Send your account number and OTP to this number to secure your funds.,Fake GCash/Bank,synthetic_v1
+"PayMaya: Congratulations, na-upgrade ang wallet mo. I-click ang link at ilagay ang password para ma-confirm.",Fake GCash/Bank,synthetic_v1
+Security alert! Ang SMS na ito galing sa GCash. Ipadala ang 6-digit code na dumating sa phone mo para i-secure ang account mo.,Fake GCash/Bank,synthetic_v1
+"CONGRATULATIONS! Nanalo ka ng PHP 50,000 sa GCash Anniversary Raffle! I-click ang link para i-claim: bit.ly/claim-prize-50k",Prize/Raffle,synthetic_v1
+Ikaw ang napili na winner ng Smart Mega Raffle 2026! Magbayad lang ng PHP 500 processing fee para makuha ang iyong brand new iPhone.,Prize/Raffle,synthetic_v1
+"Nakadaog ka ug motorsiklo sa Facebook Giveaway! Send your full name, address ug ID para ma-claim. Hurry, limited time!",Prize/Raffle,synthetic_v1
+"Winner ka! Ang number mo ay napili sa Lucky Draw ng Globe. Tumawag sa 0926xxxxxxx para sa claim ng PHP 100,000 cash.",Prize/Raffle,synthetic_v1
+Congrats! You won a free Samsung phone from Shopee Mega Sale. Pay shipping fee of PHP 350 via GCash to claim.,Prize/Raffle,synthetic_v1
+"PBA TICKET RAFFLE: Ikaw ay nanalo ng 2 tickets at PHP 20,000! Mag-send ng GCash PHP 200 para sa verification ng prize.",Prize/Raffle,synthetic_v1
+Swerte mo! Napili ka sa Jollibee Free Meal for a Year promo. I-click ang link at i-share sa 10 friends para i-claim.,Prize/Raffle,synthetic_v1
+"Nakadaog ka sa TikTok Lucky Spin ug PHP 25,000. Ihatag ang imong GCash number ug OTP aron madawat ang premyo.",Prize/Raffle,synthetic_v1
+Mabuhay! Ikaw ay isa sa mga lucky winners ng Cash Giveaway. I-message agad kami sa Telegram para sa prize.,Prize/Raffle,synthetic_v1
+"Notice: You have been selected as Grand Prize winner of PHP 1,000,000. Send tax fee PHP 2,000 first to release the money.",Prize/Raffle,synthetic_v1
+"HIRING! Online Job, PHP 3,000-5,000 DAILY, like and subscribe lang sa videos. Walang experience needed. Message us sa Telegram agad.",Job Offer,synthetic_v1
+"Need 10 tao for work from home! Kita ka ng PHP 1,500 per day sa pag-rate ng products. Magdeposit lang ng PHP 1,000 for activation.",Job Offer,synthetic_v1
+"Naay trabaho online, sweldo PHP 20,000 per week. Magbayad lang ug PHP 800 nga registration fee ug training materials.",Job Offer,synthetic_v1
+"Hi, we found your resume. Part-time job, PHP 800 per hour. Add us on WhatsApp para sa details. Limited slots only!",Job Offer,synthetic_v1
+"Hiring ng data encoder! No interview, agad-agad ang start. Send PHP 500 para sa uniform at ID, refundable daw.",Job Offer,synthetic_v1
+"Earn PHP 10,000 daily gamit lang ang phone! I-click ang link, mag-register at mag-invest ng PHP 2,000 para sa starter task.",Job Offer,synthetic_v1
+"Congratulations, hired ka na bilang Lazada online reviewer! Magpadala ng bank details at selfie with ID para sa payroll.",Job Offer,synthetic_v1
+"Trabaho sa abroad, visa guaranteed! Bayad lang ng PHP 15,000 placement fee ngayon, bukas na ang flight mo.",Job Offer,synthetic_v1
+"Gusto ka namin i-hire as home-based agent. Walang requirements, PHP 4,000 daily. Pindota ang link ug pagbayad sa slot fee.",Job Offer,synthetic_v1
+"Task job alert! Kumita ng PHP 300 sa bawat task, i-withdraw agad. Mag-top up muna ng PHP 3,000 para ma-unlock ang higher tasks.",Job Offer,synthetic_v1
+"APPROVED na ang loan mo na PHP 20,000! Walang collateral, walang requirements. Magbayad lang ng PHP 1,500 insurance fee bago i-release.",Loan,synthetic_v1
+"Need urgent cash? Instant loan up to PHP 50,000, no credit check. Pindota ang link at ibigay ang ID at selfie: bit.ly/fastloan-ph",Loan,synthetic_v1
+"Naa kay pre-approved nga loan nga PHP 30,000! Ipadala ang processing fee nga PHP 1,000 sa GCash aron ma-release ugma.",Loan,synthetic_v1
+"Utang? Wag kang mag-alala! Online lending, 5 minutes approval. I-download ang app at bigyan ng access ang contacts at photos mo.",Loan,synthetic_v1
+FINAL NOTICE: Overdue ang loan mo. Magbayad ngayon o ipapahiya ka namin sa lahat ng contacts mo at sa Facebook.,Loan,synthetic_v1
+"Congrats! Qualified ka for PHP 100,000 SSS-backed loan. Send your SSS number at PHP 2,000 reservation fee para sa release.",Loan,synthetic_v1
+"Loan approved ka na pero kulang ang credit score mo. Magdeposit ng PHP 3,000 para ma-boost at ma-release ang pera mo.",Loan,synthetic_v1
+"Kinahanglan ug kwarta? Dali-dali nga loan, walay collateral. Magbayad lang ug PHP 700 nga verification fee ug mag-send ug selfie.",Loan,synthetic_v1
+"Pautang! Walang credit check, 0% interest sa unang buwan. I-click ang link at mag-send ng PHP 500 para sa notarial fee.",Loan,synthetic_v1
+"Government Cash Aid Loan: PHP 25,000 para sa lahat ng employed. Mag-register sa link na ito at magbayad ng PHP 1,200 handling fee.",Loan,synthetic_v1
+J&T Express: Hindi ma-deliver ang parcel mo dahil kulang ang address. I-update dito sa jnt-redelivery-ph.top at magbayad ng PHP 35.,Fake Delivery,synthetic_v1
+LBC NOTICE: Ang package mo ay naka-hold sa warehouse. Magbayad ng customs fee PHP 450 gamit ang link: bit.ly/lbc-hold-pay,Fake Delivery,synthetic_v1
+Ang imong parcel gikan sa Shopee naa sa Cebu hub apan dili ma-deliver. Pindota ang link ug ibutang ang imong card details para sa redelivery fee.,Fake Delivery,synthetic_v1
+Flash Express: Ang parcel ay returned to sender. Confirm your delivery address at magbayad ng PHP 99 re-delivery fee: flash-track.xyz,Fake Delivery,synthetic_v1
+"DHL: May dumating na package galing abroad. Magbayad ng PHP 1,800 customs tax sa GCash para ma-release ngayong araw.",Fake Delivery,synthetic_v1
+Your Lazada order cannot be delivered. Update your details within 12 hours or the parcel will be cancelled: lzd-update.top/track,Fake Delivery,synthetic_v1
+"Kuya rider here, nasa labas na ako ng bahay mo. Paki-click ang link at i-send ang OTP para ma-confirm ang delivery.",Fake Delivery,synthetic_v1
+Ninja Van: Delivery failed. I-reschedule ngayon at ilagay ang credit card info para sa verification: ninja-reschedule.online,Fake Delivery,synthetic_v1
+Naay package nga naghulat nimo sa post office. Magpadala ug PHP 250 storage fee aron dili ma-return sa sender.,Fake Delivery,synthetic_v1
+PHLPost: Ang inyong parcel ay may unpaid duties. Mag-click dito at magbayad within 24 hrs o ma-return ito: phlpost-duty.cc,Fake Delivery,synthetic_v1
+"Pa-send naman ng notes natin sa Science, absent kasi ako kahapon. Salamat!",Safe,synthetic_v2
+"Dad, nasa jeep na ko papuntang school. Text kita pag nakarating na.",Safe,synthetic_v2
+Unsa nang assignment sa Filipino? Wala ko kabalo asa isumite.,Safe,synthetic_v2
+Globe: You have successfully registered to GoSURF50. Valid for 7 days. Dial *143# to manage.,Safe,synthetic_v2
+"BDO: You made a purchase of PHP 1,250.00 at SM Supermarket on 12/03. If not you, call our official hotline on the back of your card.",Safe,synthetic_v2
+Smart: Your Giga 99 promo has been activated. Enjoy 8GB data valid for 30 days.,Safe,synthetic_v2
+"Hi, this is Dr. Reyes' clinic. Reminder of your appointment tomorrow 2pm. Reply YES to confirm.",Safe,synthetic_v2
+"Happy birthday, Lola! Bisita mi nimo sa Sabado, dad-on namo ang pansit.",Safe,synthetic_v2
+"Your Grab ride is arriving. Driver Mark, Toyota Vios ABC 1234. Please be ready at pickup point.",Safe,synthetic_v2
+"Anak, nakabayad na ako ng tuition mo. Keep the receipt lang ha.",Safe,synthetic_v2
+J&T Express: Your parcel is out for delivery today. Please prepare PHP 450 for COD. Rider will call you.,Safe,synthetic_v2
+"Meralco: Your bill of PHP 1,980 is due on Dec 5. Pay through the Meralco app, GCash, or authorized centers.",Safe,synthetic_v2
+"Group project natin: ako na bahala sa slides, ikaw sa report. Send mo by Friday.",Safe,synthetic_v2
+"Nagluto ko ug adobo, pasagdi lang nako para nimo sa lamesa.",Safe,synthetic_v2
+"GCash: You sent PHP 200.00 to Juan D. on Nov 20, 4:15 PM. Ref No. 8837261045.",Safe,synthetic_v2
+"Class suspended bukas dahil sa bagyo, ayon sa announcement ng school.",Safe,synthetic_v2
+"Hello po, si Ana ito. Pwede po bang magpa-reserve ng 2 slot sa badminton bukas ng gabi?",Safe,synthetic_v2
+Maya: Your PHP 300 load purchase was successful. Thank you for using Maya.,Safe,synthetic_v2
+"Pre, tara kape mamaya after class. Libre ko na.",Safe,synthetic_v2
+Shopee: Your order has been shipped and will arrive in 2-3 days. Track in the Shopee app.,Safe,synthetic_v2
+"Ate, ni-deposit na nako ang gamit sa imong account. Palihug check sa imong app.",Safe,synthetic_v2
+Your Netflix payment of PHP 549 was received. Thank you!,Safe,synthetic_v2
+LBC: Your package is ready for pick-up at the branch. Bring a valid ID.,Safe,synthetic_v2
+"Sir, nasubmit ko na po ang requirements sa HR kahapon. Please confirm lang po kung kumpleto na.",Safe,synthetic_v2
+"Wag kalimutan ang pamasahe bukas, may field trip tayo sa Cebu City.",Safe,synthetic_v2
+"BPI: Never share your OTP, PIN, or password with anyone. BPI will never ask for these via SMS or call.",Safe,synthetic_v2
+"Mama, nakaabot na ko sa Dumaguete. Sakay nalang ko tricycle padung sa balay.",Safe,synthetic_v2
+"Reminder: Vaccination schedule ni baby sa Biyernes, 9am sa health center.",Safe,synthetic_v2
+GCash: Na-detect ang suspicious login sa account mo mula sa ibang device. Ibigay ang 6-digit OTP para ma-block ito agad.,Fake GCash/Bank,synthetic_v2
+METROBANK: Your online banking has been deactivated. Re-activate now at metrobank-secure-login.top within 12 hrs.,Fake GCash/Bank,synthetic_v2
+"Hi po, nagkamali ako ng send ng PHP 5,000 sa GCash mo. Paki-send pabalik sa number na to, kailangan ko po talaga. 0918xxxxxxx",Fake GCash/Bank,synthetic_v2
+Maya Alert: Naay naka-link nga bag-ong device sa imong account. I-confirm gamit ang imong MPIN dinhi: bit.ly/maya-confirm1,Fake GCash/Bank,synthetic_v2
+CHINABANK: Your ATM card will expire today. Update your card details here: chinabank-update.xyz and enter the OTP.,Fake GCash/Bank,synthetic_v2
+"GCash Customer Care: Nanalo ang account mo ng cashback na PHP 3,000. Ibigay ang MPIN para ma-credit ito.",Fake GCash/Bank,synthetic_v2
+SECURITY BANK: Hindi ma-verify ang identity mo. Mag-upload ng selfie with ID at ilagay ang PIN dito: secbank-verify.cc,Fake GCash/Bank,synthetic_v2
+"GCash: Ang account mo ay may violation, i-verify within 3 hours o permanente itong ma-ban. Click: gcash-help-center.online",Fake GCash/Bank,synthetic_v2
+Pindota kini nga link aron dili ma-block ang imong BDO account karon. Ibutang ang card number ug CVV: bdo-ph-secure.top,Fake GCash/Bank,synthetic_v2
+"RCBC notice: May na-hold na PHP 12,000 sa account mo. Tawagan ang 0927xxxxxxx at ibigay ang OTP para ma-release.",Fake GCash/Bank,synthetic_v2
+"Congratulations! Napili ang number mo bilang winner ng Lazada Anniversary Draw. Claim your PHP 30,000: lzd-winner.top",Prize/Raffle,synthetic_v2
+Nakadaog ka ug bag-ong laptop sa Shopee Lucky Draw! Pagpadala ug PHP 400 para sa delivery fee.,Prize/Raffle,synthetic_v2
+"Ikaw ay nanalo sa Facebook Cash Raffle! I-send ang GCash number mo at OTP para ma-transfer ang PHP 75,000.",Prize/Raffle,synthetic_v2
+"Mega Promo: You are our lucky winner of a brand new motorcycle! Pay PHP 1,500 registration fee to claim.",Prize/Raffle,synthetic_v2
+"SM Mall Raffle: Nanalo ka ng PHP 10,000 gift card. Mag-click dito at ilagay ang credit card details: sm-gift-claim.xyz",Prize/Raffle,synthetic_v2
+Swerte ka! Napili ka sa Coca-Cola Promo. Magpadala ng PHP 300 para sa tax at ma-release ang premyo mo.,Prize/Raffle,synthetic_v2
+"Winner ka sa Pagcor Online Draw ug PHP 500,000! Kontaka ang agent sa Viber ug pagbayad ug PHP 3,000 nga fee.",Prize/Raffle,synthetic_v2
+Congratulations sa Smart Subscriber! Nanalo ka ng iPhone 15. Sagutan ang survey at magbayad ng PHP 250 delivery.,Prize/Raffle,synthetic_v2
+ALERT: Ikaw ang grand winner ng TikTok Shop Giveaway. I-DM kami sa Telegram at ibigay ang ID para makuha ang cash prize.,Prize/Raffle,synthetic_v2
+Nanalo ka ng free grocery for 1 year mula sa Puregold! I-share sa 20 groups at i-click ang link para makuha.,Prize/Raffle,synthetic_v2
+"Need agent! Work from home, PHP 2,500 per day, like and share lang ng posts. Magbayad ng PHP 600 para sa account setup.",Job Offer,synthetic_v2
+"Hiring ka na bilang online seller assistant. Walang interview. Magdeposit ng PHP 2,000 bilang security deposit.",Job Offer,synthetic_v2
+"Naay bakante nga trabaho sa call center online, sweldo PHP 35,000. Pagbayad lang ug PHP 1,000 para sa training kit.",Job Offer,synthetic_v2
+"Gusto mo ba kumita ng extra? Ipalit lang ng mga items online at kumita ka ng 30% commission. Mag-invest ng PHP 5,000 muna.",Job Offer,synthetic_v2
+"Job offer: Virtual assistant, PHP 1,000 per hour. Walang requirements. Send ang bank details at ID mo sa WhatsApp.",Job Offer,synthetic_v2
+"Hiring ng package sorter! Direct hire, no experience. Magbayad ng PHP 700 para sa medical at uniform.",Job Offer,synthetic_v2
+"Pagtrabaho sa abroad ingon Dubai! Visa ug ticket guaranteed. Pagpadala ug PHP 20,000 karon para sa slot.",Job Offer,synthetic_v2
+"Complete simple tasks, earn PHP 500 per task! Mag-top up ng PHP 1,500 para ma-activate ang account. Join sa Telegram.",Job Offer,synthetic_v2
+"Ngayon lang! Magtrabaho sa bahay bilang data entry, PHP 800 daily. I-click ang link at magbayad ng membership fee.",Job Offer,synthetic_v2
+"Congratulations, napili ka sa Shopee affiliate program! Magbayad ng PHP 1,200 para ma-unlock ang commission.",Job Offer,synthetic_v2
+"PRE-APPROVED: Loan na PHP 40,000, walang collateral. Magpadala lang ng PHP 1,800 bilang processing fee.",Loan,synthetic_v2
+"Instant cash loan! 10 minutes approval, no ID required. I-install ang app: quickcash-ph.top at i-allow ang contacts.",Loan,synthetic_v2
+"Nakuha na ang loan mo nga PHP 15,000. Pagbayad ug PHP 900 nga insurance aron ma-release karon.",Loan,synthetic_v2
+Overdue ka na! Bayaran mo na ang utang mo o ipapadala namin sa lahat ng contacts mo na magnanakaw ka.,Loan,synthetic_v2
+"Loan approval notice: Qualified ka sa PHP 60,000. Magdeposit ng PHP 2,500 para sa credit score verification.",Loan,synthetic_v2
+"Need pera? Utang online, 0% interest. Ipadala ang selfie with ID at PHP 600 para sa activation.",Loan,synthetic_v2
+"Pautang ang gobyerno! Cash loan na PHP 20,000 para sa lahat. Mag-register at magbayad ng PHP 1,000 sa link na ito.",Loan,synthetic_v2
+"Gusto mo ug dali nga kwarta? Loan hangtod PHP 50,000. Pagpadala ug PHP 800 nga reservation fee ug OTP.",Loan,synthetic_v2
+"BIGLANG APPROVED! Loan mo na PHP 25,000 ay naka-hold. Bayaran muna ang PHP 1,500 release fee sa GCash.",Loan,synthetic_v2
+"Cash loan sa 5 minuto! I-download ang app, i-allow ang access sa photos at contacts, at ilagay ang bank PIN.",Loan,synthetic_v2
+J&T: Na-hold ang parcel mo dahil sa maling address. Update ngayon at magbayad ng PHP 40: jnt-address-fix.top,Fake Delivery,synthetic_v2
+Shopee Express: Your parcel could not be delivered. Pay PHP 50 redelivery fee at spx-redeliver.xyz within 24 hrs.,Fake Delivery,synthetic_v2
+"Ang imong package gikan sa China naa na sa customs. Magbayad ug PHP 1,200 customs fee sa GCash para ma-release.",Fake Delivery,synthetic_v2
+LBC: Hindi ma-deliver ang package mo. I-click ang link at ilagay ang card details para sa re-delivery: lbc-redeliver.cc,Fake Delivery,synthetic_v2
+Ninja Van: Ang parcel mo ay nasa warehouse. I-confirm ang OTP na dumating sa phone mo para ma-schedule ang delivery.,Fake Delivery,synthetic_v2
+"DHL Express: Package on hold. Magbayad ng PHP 2,000 tax fee dito: dhl-ph-pay.top para ma-release ngayong araw.",Fake Delivery,synthetic_v2
+Rider here. Nasa gate ako pero hindi ka sumasagot. Click this link para i-confirm ang location: bit.ly/rider-loc1,Fake Delivery,synthetic_v2
+Ang imong Lazada parcel gibalik na sa sender. Bayad ug PHP 120 nga storage fee aron dili ma-cancel: lzd-return.online,Fake Delivery,synthetic_v2
+2GO: Ang inyong cargo ay may pending charges. Mag-send ng PHP 650 sa GCash para ma-release ang package.,Fake Delivery,synthetic_v2
+"Flash Express: Delivery attempt failed 2x. I-update ang address at magbayad ng PHP 60 dito, kung hindi ibabalik ang parcel: flash-update.xyz",Fake Delivery,synthetic_v2
