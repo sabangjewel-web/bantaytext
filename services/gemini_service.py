@@ -10,8 +10,11 @@ DEFAULT_MODEL = "gemini-3.5-flash"  # change via GEMINI_MODEL in secrets if Goog
 # Optional backup model. Leave empty unless you set GEMINI_FALLBACK_MODEL in Streamlit secrets.
 FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "").strip()
 RETRIES_PER_MODEL = 2
-REQUEST_TIMEOUT_MS = 12000  # give up on one Gemini call after 12 seconds
+REQUEST_TIMEOUT_MS = 25000  # give up on one Gemini call after 25 seconds
 TRANSIENT_MARKERS = ("503", "UNAVAILABLE", "overloaded", "high demand", "500", "INTERNAL", "DEADLINE", "timed out", "timeout")
+
+_CACHE: dict = {}
+_CACHE_MAX = 200
 
 SCAM_TYPES = ["Fake GCash/Bank", "Prize/Raffle", "Job Offer", "Loan",
               "Fake Delivery", "Other Scam", "None"]
@@ -66,8 +69,20 @@ def _generate(client, model_name: str, text: str, language: str):
     )
 
 
-MAX_FALLBACKS = 3
+MAX_FALLBACKS = 2
 SKIP_WORDS = ("image", "tts", "audio", "live", "native", "embedding", "robotics", "computer-use")
+
+
+def _is_quota(exc: Exception) -> bool:
+    """429 / quota exceeded: waiting on the same model will not help, but another model may work."""
+    text = f"{type(exc).__name__}: {exc}"
+    return "429" in text or "resource_exhausted" in text.lower() or "quota" in text.lower()
+
+
+def _is_timeout(exc: Exception) -> bool:
+    """A slow answer will usually be slow again, so do not retry the same model."""
+    text = f"{type(exc).__name__}: {exc}".lower()
+    return any(w in text for w in ("deadline", "timed out", "timeout"))
 
 
 def _attempts(client, model: str, text: str, language: str, attempts: int):
@@ -76,7 +91,7 @@ def _attempts(client, model: str, text: str, language: str, attempts: int):
         try:
             return _generate(client, model, text, language)
         except Exception as exc:  # noqa: BLE001
-            if not _is_transient(exc) or attempt == attempts - 1:
+            if not _is_transient(exc) or _is_quota(exc) or _is_timeout(exc) or attempt == attempts - 1:
                 raise
             time.sleep(1.5 * (attempt + 1))
 
@@ -107,7 +122,7 @@ def _generate_with_retry(client, model_name: str, text: str, language: str):
         return _attempts(client, model_name, text, language, RETRIES_PER_MODEL)
     except Exception as exc:  # noqa: BLE001
         primary_error = exc
-        if not _is_transient(exc):
+        if not (_is_transient(exc) or _is_quota(exc)):
             raise
     candidates = []
     if FALLBACK_MODEL and FALLBACK_MODEL != model_name:
@@ -123,6 +138,9 @@ def _generate_with_retry(client, model_name: str, text: str, language: str):
 
 def analyze(text: str, api_key: str, language: str = "Taglish", model_name: str = DEFAULT_MODEL) -> dict:
     """Call Gemini and return a validated result dict. Raises on API or parsing errors."""
+    cache_key = (text.strip(), language, model_name)
+    if cache_key in _CACHE:
+        return dict(_CACHE[cache_key])
     client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS))
     response = _generate_with_retry(client, model_name, text, language)
     raw = (response.text or "").strip().removeprefix("```json").removesuffix("```").strip()
@@ -132,4 +150,7 @@ def analyze(text: str, api_key: str, language: str = "Taglish", model_name: str 
         data["verdict"] = "Suspicious"
     if data["scam_type"] not in SCAM_TYPES:
         data["scam_type"] = "Other Scam"
+    if len(_CACHE) >= _CACHE_MAX:
+        _CACHE.clear()
+    _CACHE[cache_key] = dict(data)
     return data
