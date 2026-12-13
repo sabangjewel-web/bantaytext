@@ -7,7 +7,8 @@ from google import genai
 from google.genai import types
 
 DEFAULT_MODEL = "gemini-3.5-flash"  # change via GEMINI_MODEL in secrets if Google renames it
-FALLBACK_MODEL = "gemini-2.5-flash"  # used only if the main model stays overloaded
+# Optional backup model. Leave empty unless you set GEMINI_FALLBACK_MODEL in Streamlit secrets.
+FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "").strip()
 RETRIES_PER_MODEL = 2
 REQUEST_TIMEOUT_MS = 12000  # give up on one Gemini call after 12 seconds
 TRANSIENT_MARKERS = ("503", "UNAVAILABLE", "overloaded", "high demand", "500", "INTERNAL", "DEADLINE", "timed out", "timeout")
@@ -66,20 +67,25 @@ def _generate(client, model_name: str, text: str, language: str):
 
 
 def _generate_with_retry(client, model_name: str, text: str, language: str):
-    """Try the main model a few times, then the fallback model, before giving up."""
-    models = [model_name] + ([FALLBACK_MODEL] if FALLBACK_MODEL != model_name else [])
-    last_error = None
-    for model in models:
+    """Try the main model a few times, then the optional fallback model."""
+    models = [model_name]
+    if FALLBACK_MODEL and FALLBACK_MODEL != model_name:
+        models.append(FALLBACK_MODEL)
+    primary_error = None
+    for index, model in enumerate(models):
         for attempt in range(RETRIES_PER_MODEL):
             try:
                 return _generate(client, model, text, language)
             except Exception as exc:  # noqa: BLE001
-                last_error = exc
+                if index == 0:
+                    primary_error = exc
                 if not _is_transient(exc):
-                    raise  # bad key, quota, bad request: retrying will not help
+                    if index == 0:
+                        raise  # bad key, quota, bad request: retrying will not help
+                    break  # the fallback model is unusable (e.g. 404): ignore it
                 if attempt < RETRIES_PER_MODEL - 1:
                     time.sleep(1.5 * (attempt + 1))
-    raise last_error
+    raise primary_error
 
 
 def analyze(text: str, api_key: str, language: str = "Taglish", model_name: str = DEFAULT_MODEL) -> dict:
